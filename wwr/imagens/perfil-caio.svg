@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title">
+  <title id="title">Retrato ilustrado de Caio</title>
+  <rect width="200" height="200" fill="#c6e8df"/>
+  <circle cx="100" cy="80" r="42" fill="#d39a72"/>
+  <path d="M58 71c3-32 21-51 45-51 29 0 45 21 41 52-16-5-27-15-34-27-13 17-28 25-52 26z" fill="#3c3028"/>
+  <path d="M35 200c6-48 28-72 65-72s59 24 65 72" fill="#123344"/>
+  <path d="M81 105c12 7 26 7 38 0" fill="none" stroke="#774a37" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="84" cy="81" r="3" fill="#243238"/>
+  <circle cx="117" cy="81" r="3" fill="#243238"/>
+</svg>

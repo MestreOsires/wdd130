@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fale com a equipe da Aventura nas Águas: tire dúvidas sobre rafting, reservas e nossos passeios em Brotas.">
+    <meta name="author" content="Carlos Rafael Alves Rodrigues">
+    <title>Fale Conosco | Aventura nas Águas</title>
+    <link rel="stylesheet" href="estilos/rafting.css">
+  </head>
+  <body>
+    <header>
+      <a href="index.html">
+        <img src="imagens/logo.svg" alt="Aventura nas Águas Rafting">
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="../index.html">Página Inicial</a>
+        <a href="sobre.html">Sobre Nós</a>
+        <a href="contato.html" aria-current="page">Contato</a>
+      </nav>
+    </header>
+    <main class="pagina-contato">
+      <section class="intro-contato">
+        <h1>Vamos conversar sobre o rio?</h1>
+        <p>Estamos aqui para ajudar você a planejar sua próxima aventura. Fale com nossa equipe ou envie sua mensagem pelo formulário.</p>
+        <a class="botao-contato" href="#formulario">Enviar uma mensagem</a>
+      </section>
+
+      <section class="informacoes-contato" aria-labelledby="titulo-contato">
+        <div class="dados-contato">
+          <h2 id="titulo-contato">Informações de contato</h2>
+          <address>
+            <p><strong>Endereço</strong><br>Rua das Corredeiras, 125<br>Centro, Brotas – SP, 17380-000</p>
+            <p><strong>Telefone</strong><br><a href="tel:+551436523210">(14) 3652-3210</a><br><a href="tel:+5514998765432">(14) 99876-5432</a></p>
+            <p><strong>E-mail</strong><br><a href="mailto:contato@aventuranasaguas.com.br">contato@aventuranasaguas.com.br</a></p>
+          </address>
+          <p class="horario-contato"><strong>Atendimento:</strong> todos os dias, das 8h às 18h.</p>
+        </div>
+        <div class="mapa-contato">
+          <iframe
+            title="Mapa de localização da Aventura nas Águas em Brotas, São Paulo"
+            src="https://maps.google.com/maps?q=Brotas%2C%20SP%2C%20Brasil&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </section>
+
+      <section class="equipe-contato" aria-labelledby="titulo-equipe">
+        <h2 id="titulo-equipe">Conheça quem recebe sua mensagem</h2>
+        <div class="lista-equipe">
+          <figure>
+            <img src="imagens/perfil-marina.svg" alt="Ilustração de Marina, guia de rafting">
+            <figcaption><strong>Marina Costa</strong><span>Guia de rafting</span></figcaption>
+          </figure>
+          <figure>
+            <img src="imagens/perfil-caio.svg" alt="Ilustração de Caio, coordenador de reservas">
+            <figcaption><strong>Caio Mendes</strong><span>Coordenador de reservas</span></figcaption>
+          </figure>
+          <figure>
+            <img src="imagens/perfil-luiza.svg" alt="Ilustração de Luiza, atendimento ao cliente">
+            <figcaption><strong>Luiza Rocha</strong><span>Atendimento ao cliente</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="formulario-contato" id="formulario" aria-labelledby="titulo-formulario">
+        <div class="texto-formulario">
+          <h2 id="titulo-formulario">Envie sua mensagem</h2>
+          <p>Preencha os campos abaixo. Ao enviar, seu aplicativo de e-mail será aberto com a mensagem pronta para você encaminhar.</p>
+        </div>
+        <form action="mailto:contato@aventuranasaguas.com.br" method="post" enctype="text/plain">
+          <div class="campos-formulario">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="Nome" type="text" autocomplete="name" required>
+
+            <label for="email">Seu e-mail</label>
+            <input id="email" name="E-mail" type="email" autocomplete="email" required>
+
+            <fieldset class="finalidade">
+              <legend>Qual é o assunto da mensagem?</legend>
+              <label><input type="radio" name="Assunto" value="Consulta Geral" required> Consulta Geral</label>
+              <label><input type="radio" name="Assunto" value="Pergunta sobre Reserva"> Pergunta sobre Reserva</label>
+              <label><input type="radio" name="Assunto" value="Sugestão de Site"> Sugestão de Site</label>
+            </fieldset>
+
+            <label for="mensagem">Sua mensagem</label>
+            <textarea id="mensagem" name="Mensagem" rows="6" required></textarea>
+
+            <label class="opcao-newsletter" for="newsletter">
+              <input id="newsletter" name="Newsletter" type="checkbox" value="Sim">
+              Quero receber a newsletter mensal
+            </label>
+          </div>
+          <button type="submit">Enviar mensagem</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>
+        © 2026 Aventura nas Águas | Carlos Rafael Alves Rodrigues
+        <small class="creditos">
+          Fotos: <a href="https://commons.wikimedia.org/wiki/File:Rafting,_F%C4%B1rt%C4%B1na_Deresi,_Rize_2014.jpg" target="_blank" rel="noopener noreferrer">Hamdigumus, Fırtına Deresi (CC0)</a> e
+          <a href="https://commons.wikimedia.org/wiki/File:Rafting_Cetina_04.jpg" target="_blank" rel="noopener noreferrer">Cookies4ever, Rafting Cetina (CC0)</a>, via Wikimedia Commons.
+        </small>
+      </p>
+      <nav class="redes-sociais" aria-label="Redes sociais">
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+          <img src="imagens/facebook.svg" alt="Facebook">
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+          <img src="imagens/linkedin.svg" alt="LinkedIn">
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+          <img src="imagens/instagram.svg" alt="Instagram">
+        </a>
+      </nav>
+    </footer>
+  </body>
+</html>
