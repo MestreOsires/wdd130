@@ -189,7 +189,237 @@ footer a {
 footer .creditos {
   display: block;
   margin-top: 0.75rem;
-  font-size: 0.8rem;
+  font-size: 0.82rem;
+}
+
+.pagina-contato + footer .creditos a {
+  color: var(--cor-primaria);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.pagina-contato {
+  width: 100%;
+}
+
+.pagina-contato section {
+  margin: 0 0 2rem;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.pagina-contato h1,
+.pagina-contato h2 {
+  text-align: left;
+}
+
+.pagina-contato a {
+  color: var(--cor-primaria);
+  text-underline-offset: 0.15em;
+}
+
+.pagina-contato .intro-contato {
+  padding: 2rem clamp(1.25rem, 4vw, 2.5rem);
+  background-color: var(--cor-primaria);
+  color: #fff;
+}
+
+.intro-contato h1 {
+  margin-bottom: 0.75rem;
+  color: #fff;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.intro-contato p {
+  max-width: 62ch;
+  margin: 0;
+  padding: 0;
+  font-size: 1.1rem;
+}
+
+.pagina-contato .botao-contato {
+  display: inline-block;
+  min-height: 48px;
+  margin: 1.25rem 0 0 16px;
+  padding: 0.85rem 1.25rem;
+  color: #fff;
+  background-color: var(--cor-destaque1);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.pagina-contato .botao-contato:hover {
+  background-color: #32718a;
+}
+
+.pagina-contato .botao-contato:focus-visible {
+  outline: 3px solid var(--cor-destaque2);
+  outline-offset: 3px;
+}
+
+.informacoes-contato {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(280px, 1.1fr);
+  align-items: stretch;
+  gap: 1.5rem;
+  background-color: #fff;
+}
+
+.dados-contato h2,
+.equipe-contato h2,
+.texto-formulario h2 {
+  margin-bottom: 1rem;
+}
+
+.dados-contato address {
+  font-style: normal;
+}
+
+.dados-contato address p,
+.horario-contato {
+  margin: 0 0 1rem;
+  padding: 0;
+}
+
+.dados-contato a {
+  color: var(--cor-primaria);
+}
+
+.horario-contato {
+  margin-top: 1rem;
+}
+
+.mapa-contato {
+  min-height: 300px;
+}
+
+.mapa-contato iframe {
+  display: block;
+  width: 100%;
+  min-height: 300px;
+  height: 100%;
+  border: 0;
+}
+
+.equipe-contato {
+  background-color: var(--cor-secundaria);
+}
+
+.lista-equipe {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.lista-equipe figure {
+  min-width: 0;
+  text-align: center;
+}
+
+.lista-equipe img {
+  display: block;
+  width: min(100%, 170px);
+  aspect-ratio: 1;
+  margin: 0 auto 0.75rem;
+  border-radius: 50%;
+}
+
+.lista-equipe figcaption span {
+  display: block;
+  margin-top: 0.25rem;
+}
+
+.formulario-contato {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.7fr) minmax(0, 1.3fr);
+  gap: 2rem;
+  background-color: #fff;
+}
+
+.texto-formulario p {
+  margin: 0;
+  padding: 0;
+}
+
+.campos-formulario {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.campos-formulario > label,
+.finalidade legend {
+  font-weight: bold;
+}
+
+.campos-formulario input[type="text"],
+.campos-formulario input[type="email"],
+.campos-formulario textarea {
+  width: 100%;
+  min-height: 44px;
+  margin-bottom: 0.6rem;
+  padding: 0.7rem;
+  border: 1px solid #53656b;
+  border-radius: 3px;
+  color: var(--cor-texto);
+  background-color: #fff;
+  font: inherit;
+}
+
+.campos-formulario textarea {
+  resize: vertical;
+}
+
+.campos-formulario input:focus-visible,
+.campos-formulario textarea:focus-visible {
+  outline: 3px solid var(--cor-destaque2);
+  outline-offset: 2px;
+}
+
+.finalidade {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0.3rem 0 0.75rem;
+  padding: 0;
+  border: 0;
+}
+
+.finalidade legend {
+  margin-bottom: 0.8rem;
+}
+
+.finalidade label,
+.opcao-newsletter {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.finalidade input,
+.opcao-newsletter input {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--cor-primaria);
+}
+
+.formulario-contato button {
+  min-height: 48px;
+  margin-top: 1.25rem;
+  padding: 0.8rem 1.5rem;
+  border: 0;
+  border-radius: 3px;
+  color: #fff;
+  background-color: var(--cor-primaria);
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.formulario-contato button:hover {
+  background-color: var(--cor-destaque1);
+}
+
+.formulario-contato button:focus-visible {
+  outline: 3px solid var(--cor-destaque2);
+  outline-offset: 3px;
 }
 
 @media (max-width: 600px) {
@@ -223,5 +453,21 @@ footer .creditos {
   .hero article {
     position: static;
     margin: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .informacoes-contato,
+  .formulario-contato {
+    grid-template-columns: 1fr;
+  }
+
+  .mapa-contato,
+  .mapa-contato iframe {
+    min-height: 240px;
+  }
+
+  .lista-equipe {
+    grid-template-columns: 1fr;
   }
 }

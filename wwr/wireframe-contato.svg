@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Wireframe da página Fale Conosco</title>
+  <desc id="desc">Esboço do cabeçalho, introdução, informações de contato com mapa, perfis da equipe e formulário.</desc>
+  <rect width="1200" height="900" fill="#f4f8f6"/>
+  <g fill="#fff" stroke="#123344" stroke-width="3">
+    <rect x="48" y="36" width="1104" height="82" rx="4"/>
+    <rect x="48" y="142" width="1104" height="154" rx="4"/>
+    <rect x="48" y="320" width="1104" height="220" rx="4"/>
+    <rect x="48" y="564" width="1104" height="140" rx="4"/>
+    <rect x="48" y="728" width="1104" height="132" rx="4"/>
+  </g>
+  <g fill="#9ee6d7">
+    <rect x="74" y="58" width="160" height="38" rx="3"/>
+    <rect x="74" y="166" width="1052" height="106" rx="3"/>
+    <rect x="632" y="346" width="492" height="166" rx="3"/>
+    <circle cx="245" cy="626" r="42"/>
+    <circle cx="600" cy="626" r="42"/>
+    <circle cx="955" cy="626" r="42"/>
+    <rect x="608" y="752" width="500" height="34" rx="3"/>
+    <rect x="608" y="799" width="500" height="34" rx="3"/>
+  </g>
+  <g fill="#123344" font-family="Arial, sans-serif" font-size="24" font-weight="700">
+    <text x="270" y="85">Logotipo e navegação</text>
+    <text x="98" y="210">Título, breve introdução e ação</text>
+    <text x="96" y="365">Endereço, telefone e e-mail</text>
+    <text x="795" y="435">Mapa incorporado</text>
+    <text x="440" y="688">Perfis e cargos da equipe</text>
+    <text x="108" y="784">Formulário: nome, e-mail, assunto, mensagem</text>
+    <text x="108" y="827">Newsletter e botão de envio</text>
+  </g>
+</svg>
