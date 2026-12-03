@@ -14,14 +14,15 @@
         <img src="imagens/logo.svg" alt="Aventura nas Águas Rafting">
       </a>
       <nav aria-label="Navegação principal">
-        <a href="../index.html">Página Inicial</a>
+        <a href="index.html">Página Inicial</a>
         <a href="sobre.html">Sobre Nós</a>
-        <a href="contato.html" aria-current="page">Contato</a>
+        <a href="passeios.html">Passeios</a>
+        <a href="contato.html" aria-current="page">Fale Conosco</a>
       </nav>
     </header>
     <main class="pagina-contato">
       <section class="intro-contato">
-        <h1>Vamos conversar sobre o rio?</h1>
+        <h1>Aventura nas Águas: fale conosco</h1>
         <p>Estamos aqui para ajudar você a planejar sua próxima aventura. Fale com nossa equipe ou envie sua mensagem pelo formulário.</p>
         <a class="botao-contato" href="#formulario">Enviar uma mensagem</a>
       </section>
@@ -80,9 +81,9 @@
 
             <fieldset class="finalidade">
               <legend>Qual é o assunto da mensagem?</legend>
-              <label><input type="radio" name="Assunto" value="Consulta Geral" required> Consulta Geral</label>
-              <label><input type="radio" name="Assunto" value="Pergunta sobre Reserva"> Pergunta sobre Reserva</label>
-              <label><input type="radio" name="Assunto" value="Sugestão de Site"> Sugestão de Site</label>
+              <label for="assunto-consulta"><input id="assunto-consulta" type="radio" name="Assunto" value="Consulta Geral" required> Consulta Geral</label>
+              <label for="assunto-reserva"><input id="assunto-reserva" type="radio" name="Assunto" value="Pergunta sobre Reserva"> Pergunta sobre Reserva</label>
+              <label for="assunto-site"><input id="assunto-site" type="radio" name="Assunto" value="Sugestão de Site"> Sugestão de Site</label>
             </fieldset>
 
             <label for="mensagem">Sua mensagem</label>
