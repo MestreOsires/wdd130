@@ -471,3 +471,484 @@ footer .creditos {
     grid-template-columns: 1fr;
   }
 }
+
+.site-header {
+  width: min(1100px, calc(100% - 2rem));
+  max-width: none;
+  grid-template-columns: 180px 1fr;
+}
+
+.site-header nav {
+  justify-content: flex-end;
+  margin: 0;
+  padding: 0;
+}
+
+.site-header nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.site-footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 2rem max(1rem, calc((100% - 1100px) / 2));
+  color: #fff;
+  background-color: var(--cor-primaria);
+}
+
+.site-footer p,
+.site-footer .redes-sociais {
+  margin: 0;
+  padding: 0;
+}
+
+.site-footer .creditos a,
+.pagina-contato + .site-footer .creditos a {
+  color: #fff;
+}
+
+.site-footer a {
+  color: #fff;
+}
+
+.site-footer .redes-sociais {
+  align-self: center;
+}
+
+.pagina-inicial,
+.pagina-passeios {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.home-hero {
+  position: relative;
+  height: clamp(420px, 58vw, 680px);
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--cor-primaria);
+}
+
+.home-hero > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-hero::after {
+  position: absolute;
+  inset: 0;
+  background-color: rgb(10 27 35 / 48%);
+  content: "";
+}
+
+.home-hero-copy {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  width: min(90%, 900px);
+  color: #fff;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+
+.home-hero-copy h1 {
+  margin-bottom: 1rem;
+  color: #fff;
+  font-size: clamp(2.5rem, 8vw, 6.5rem);
+  line-height: 1.05;
+}
+
+.home-hero-copy p {
+  margin: 0 0 1.5rem;
+  padding: 0;
+  font-size: clamp(1.125rem, 2vw, 1.35rem);
+}
+
+.botao {
+  display: inline-block;
+  min-height: 48px;
+  padding: 0.85rem 1.25rem;
+  border: 0;
+  color: #fff;
+  background-color: var(--cor-primaria);
+  font: inherit;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background-color: var(--cor-destaque1);
+}
+
+.botao:focus-visible {
+  outline: 3px solid var(--cor-destaque2);
+  outline-offset: 3px;
+}
+
+.botao-claro {
+  color: var(--cor-primaria);
+  background-color: #fff;
+}
+
+.botao-claro:hover {
+  color: #fff;
+}
+
+.home-section,
+.passeios-conteudo,
+.tabela-passeios {
+  width: min(1100px, calc(100% - 2rem));
+  margin: 3rem auto;
+  padding: 1rem 0;
+  background-color: transparent;
+}
+
+.home-section > h2,
+.passeios-conteudo > h2,
+.tabela-passeios > h2 {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.ofertas-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.oferta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+.oferta:nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+.oferta img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  object-fit: cover;
+}
+
+.oferta:nth-child(even) img {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.oferta-texto {
+  align-self: center;
+  padding: 1.25rem;
+}
+
+.oferta-texto h3 {
+  margin-bottom: 0.6rem;
+  color: var(--cor-primaria);
+}
+
+.oferta-texto p {
+  margin: 0;
+  padding: 0;
+}
+
+.home-newsletter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.8fr);
+  align-items: center;
+  gap: 2rem;
+  width: 100%;
+  margin: 3rem 0 0;
+  padding: 3rem max(1rem, calc((100% - 1100px) / 2));
+  background-color: var(--cor-secundaria);
+}
+
+.home-newsletter h2 {
+  margin-bottom: 0.75rem;
+  text-align: left;
+}
+
+.home-newsletter p {
+  margin: 0;
+  padding: 0;
+}
+
+.home-newsletter form {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.home-newsletter label {
+  font-weight: bold;
+}
+
+.home-newsletter input {
+  width: 100%;
+  min-height: 44px;
+  margin-bottom: 0.5rem;
+  padding: 0.7rem;
+  border: 1px solid #53656b;
+  color: var(--cor-texto);
+  background-color: #fff;
+  font: inherit;
+}
+
+.home-newsletter input:focus-visible {
+  outline: 3px solid var(--cor-primaria);
+  outline-offset: 2px;
+}
+
+.passeios-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+  align-items: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 3rem max(1rem, calc((100% - 1100px) / 2));
+  color: #fff;
+  background-color: var(--cor-primaria);
+}
+
+.passeios-intro h1 {
+  margin-bottom: 0.75rem;
+  color: #fff;
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  line-height: 1.05;
+  text-align: left;
+}
+
+.passeios-intro p {
+  max-width: 62ch;
+  margin: 0;
+  padding: 0;
+  font-size: 1.125rem;
+}
+
+.passeios-intro .botao {
+  margin: 1.25rem 0 0 16px;
+}
+
+.passeios-intro > img {
+  display: block;
+  width: 100%;
+  height: clamp(240px, 30vw, 360px);
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.passeios-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.passeio {
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+.passeio > img {
+  display: block;
+  width: 100%;
+  height: 240px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.passeio-texto {
+  padding: 1.25rem;
+}
+
+.passeio-texto h3 {
+  margin-bottom: 0.75rem;
+  color: var(--cor-primaria);
+}
+
+.passeio-texto p {
+  margin: 0 0 0.75rem;
+  padding: 0;
+}
+
+.passeio-texto ul {
+  padding-left: 1.25rem;
+  line-height: 1.6;
+}
+
+.tabela-passeios {
+  padding-bottom: 3rem;
+}
+
+.tabela-passeios-scroll {
+  overflow-x: auto;
+}
+
+.tabela-passeios table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  text-align: left;
+}
+
+.tabela-passeios th,
+.tabela-passeios td {
+  padding: 0.85rem;
+  border: 1px solid #8a9a9e;
+}
+
+.tabela-passeios thead {
+  color: #fff;
+  background-color: var(--cor-primaria);
+}
+
+.nota-passeios {
+  margin: 1rem 0;
+  padding: 0;
+}
+
+.oferta img,
+.passeio > img {
+  transition: transform 400ms ease;
+}
+
+.oferta:hover img,
+.passeio:hover > img {
+  transform: scale(1.02);
+}
+
+@media (max-width: 900px) {
+  .passeios-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .site-header nav {
+    justify-content: center;
+  }
+
+  .ofertas-grid,
+  .oferta,
+  .home-newsletter,
+  .passeios-intro {
+    grid-template-columns: 1fr;
+  }
+
+  .oferta:nth-child(even) img {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .oferta:nth-child(3) {
+    grid-column: auto;
+  }
+
+  .passeios-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .passeios-intro > img {
+    height: 240px;
+  }
+
+  .site-footer {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .tabela-passeios-scroll {
+    overflow: visible;
+  }
+
+  .tabela-passeios table,
+  .tabela-passeios tbody {
+    display: block;
+  }
+
+  .tabela-passeios thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  .tabela-passeios tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: 1rem;
+  }
+
+  .tabela-passeios tbody th {
+    grid-column: 1 / -1;
+    background-color: #dcebe8;
+  }
+
+  .tabela-passeios tbody td::before {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: bold;
+    content: attr(data-label);
+  }
+}
+
+@keyframes entrada {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-hero > img,
+  .home-hero-copy h1,
+  .home-hero-copy p,
+  .home-hero-copy .botao,
+  .home-section > h2,
+  .oferta,
+  .oferta img,
+  .oferta-texto,
+  .home-newsletter h2,
+  .home-newsletter form,
+  .passeios-intro h1,
+  .passeios-intro p,
+  .passeios-intro .botao,
+  .passeios-intro > img,
+  .passeios-conteudo > h2,
+  .passeio,
+  .passeio > img,
+  .passeio-texto,
+  .passeio-texto h3,
+  .tabela-passeios > h2,
+  .tabela-passeios tbody tr {
+    animation: entrada 500ms ease-out both;
+  }
+}

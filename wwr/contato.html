@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="estilos/rafting.css">
   </head>
   <body>
-    <header>
+    <header class="site-header">
       <a href="index.html">
         <img src="imagens/logo.svg" alt="Aventura nas Águas Rafting">
       </a>
@@ -17,12 +17,12 @@
         <a href="index.html">Página Inicial</a>
         <a href="sobre.html">Sobre Nós</a>
         <a href="passeios.html">Passeios</a>
-        <a href="contato.html" aria-current="page">Fale Conosco</a>
+        <a href="contato.html" aria-current="page">Contato</a>
       </nav>
     </header>
     <main class="pagina-contato">
       <section class="intro-contato">
-        <h1>Aventura nas Águas: fale conosco</h1>
+        <h1>Vamos conversar sobre o rio?</h1>
         <p>Estamos aqui para ajudar você a planejar sua próxima aventura. Fale com nossa equipe ou envie sua mensagem pelo formulário.</p>
         <a class="botao-contato" href="#formulario">Enviar uma mensagem</a>
       </section>
@@ -81,9 +81,9 @@
 
             <fieldset class="finalidade">
               <legend>Qual é o assunto da mensagem?</legend>
-              <label for="assunto-consulta"><input id="assunto-consulta" type="radio" name="Assunto" value="Consulta Geral" required> Consulta Geral</label>
-              <label for="assunto-reserva"><input id="assunto-reserva" type="radio" name="Assunto" value="Pergunta sobre Reserva"> Pergunta sobre Reserva</label>
-              <label for="assunto-site"><input id="assunto-site" type="radio" name="Assunto" value="Sugestão de Site"> Sugestão de Site</label>
+              <label><input type="radio" name="Assunto" value="Consulta Geral" required> Consulta Geral</label>
+              <label><input type="radio" name="Assunto" value="Pergunta sobre Reserva"> Pergunta sobre Reserva</label>
+              <label><input type="radio" name="Assunto" value="Sugestão de Site"> Sugestão de Site</label>
             </fieldset>
 
             <label for="mensagem">Sua mensagem</label>
@@ -98,12 +98,13 @@
         </form>
       </section>
     </main>
-    <footer>
+    <footer class="site-footer">
       <p>
         © 2026 Aventura nas Águas | Carlos Rafael Alves Rodrigues
         <small class="creditos">
           Fotos: <a href="https://commons.wikimedia.org/wiki/File:Rafting,_F%C4%B1rt%C4%B1na_Deresi,_Rize_2014.jpg" target="_blank" rel="noopener noreferrer">Hamdigumus, Fırtına Deresi (CC0)</a> e
-          <a href="https://commons.wikimedia.org/wiki/File:Rafting_Cetina_04.jpg" target="_blank" rel="noopener noreferrer">Cookies4ever, Rafting Cetina (CC0)</a>, via Wikimedia Commons.
+          <a href="https://commons.wikimedia.org/wiki/File:Rafting_Cetina_04.jpg" target="_blank" rel="noopener noreferrer">Cookies4ever, Rafting Cetina (CC0)</a> e
+          <a href="https://commons.wikimedia.org/wiki/File:Rafting_no_Rio_Jacar%C3%A9_Pepira.jpg" target="_blank" rel="noopener noreferrer">User:Rangelpalma, Rio Jacaré Pepira (domínio público)</a>, via Wikimedia Commons.
         </small>
       </p>
       <nav class="redes-sociais" aria-label="Redes sociais">

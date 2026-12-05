@@ -2,21 +2,118 @@
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <title>White Water Rafting | WDD 130</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Viva a emoção do rafting em Brotas com a equipe Aventura nas Águas. Conheça nossos passeios e planeje sua próxima aventura.">
+    <meta name="author" content="Carlos Rafael Alves Rodrigues">
+    <title>Página Inicial | Aventura nas Águas</title>
+    <link rel="stylesheet" href="estilos/rafting.css">
   </head>
   <body>
-    <header>
-      <nav>
-        <a href="../index.html">Página Inicial</a>
+    <header class="site-header">
+      <a href="index.html">
+        <img src="imagens/logo.svg" alt="Aventura nas Águas Rafting">
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="index.html" aria-current="page">Página Inicial</a>
+        <a href="sobre.html">Sobre Nós</a>
+        <a href="passeios.html">Passeios</a>
+        <a href="contato.html">Contato</a>
       </nav>
     </header>
-    <main>
-      <h1>Site de Rafting - Em Breve</h1>
-      <p>Esta página será desenvolvida nas próximas semanas do curso.</p>
+
+    <main class="pagina-inicial">
+      <section class="home-hero" aria-labelledby="titulo-principal">
+        <img
+          src="imagens/rafting-firtina.jpg"
+          alt="Bote de rafting atravessando corredeiras"
+          width="1920"
+          height="1280">
+        <div class="home-hero-copy">
+          <h1 id="titulo-principal">Rafting em Brotas</h1>
+          <p>Passeios guiados para iniciantes, famílias e aventureiros.</p>
+          <a class="botao botao-claro" href="passeios.html">Conheça os passeios</a>
+        </div>
+      </section>
+
+      <section class="home-section" aria-labelledby="titulo-ofertas">
+        <h2 id="titulo-ofertas">Escolha como viver o rio</h2>
+        <div class="ofertas-grid">
+          <article class="oferta">
+            <img
+              src="imagens/rafting-cetina.jpg"
+              alt="Bote de rafting passando por corredeiras entre pedras"
+              width="1920"
+              height="1440"
+              loading="lazy">
+            <div class="oferta-texto">
+              <h3>Passeios para todos</h3>
+              <p>Há opções tranquilas para quem está começando e descidas mais animadas para quem já tem experiência. Os guias ajudam cada grupo a escolher o passeio adequado.</p>
+            </div>
+          </article>
+          <article class="oferta">
+            <img
+              src="imagens/rafting-firtina.jpg"
+              alt="Grupo remando junto em um bote nas águas brancas"
+              width="1920"
+              height="1280"
+              loading="lazy">
+            <div class="oferta-texto">
+              <h3>Aventura com orientação</h3>
+              <p>Antes de entrar no rio, a equipe explica os comandos de remo e os cuidados básicos. Assim, todos podem aproveitar a paisagem, trabalhar em equipe e curtir a descida.</p>
+            </div>
+          </article>
+          <article class="oferta">
+            <img
+              src="imagens/rafting-jacare-pepira.jpg"
+              alt="Bote de rafting descendo o rio Jacaré Pepira, em Brotas"
+              width="1200"
+              height="900"
+              loading="lazy">
+            <div class="oferta-texto">
+              <h3>Um dia ao ar livre</h3>
+              <p>Além da descida, o passeio é uma oportunidade de aproveitar o rio e a paisagem de Brotas. Consulte a equipe para planejar a opção que melhor combina com seu grupo.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="home-newsletter" aria-labelledby="titulo-newsletter">
+        <div>
+          <h2 id="titulo-newsletter">Receba novidades do rio</h2>
+          <p>Cadastre seu nome e e-mail para receber informações sobre passeios e novidades da Aventura nas Águas.</p>
+        </div>
+        <form action="mailto:contato@aventuranasaguas.com.br" method="post" enctype="text/plain">
+          <label for="newsletter-nome">Seu nome</label>
+          <input id="newsletter-nome" name="Nome" type="text" autocomplete="name" required>
+
+          <label for="newsletter-email">Seu e-mail</label>
+          <input id="newsletter-email" name="E-mail" type="email" autocomplete="email" required>
+
+          <button class="botao" type="submit">Quero receber novidades</button>
+        </form>
+      </section>
     </main>
-    <footer>
-      <p>©2026 🌴 Carlos Rafael Alves Rodrigues 🌴 Brasil</p>
+
+    <footer class="site-footer">
+      <p>
+        © 2026 Aventura nas Águas | Carlos Rafael Alves Rodrigues
+        <small class="creditos">
+          Fotos: <a href="https://commons.wikimedia.org/wiki/File:Rafting,_F%C4%B1rt%C4%B1na_Deresi,_Rize_2014.jpg" target="_blank" rel="noopener noreferrer">Hamdigumus, Fırtına Deresi (CC0)</a> e
+          <a href="https://commons.wikimedia.org/wiki/File:Rafting_Cetina_04.jpg" target="_blank" rel="noopener noreferrer">Cookies4ever, Rafting Cetina (CC0)</a> e
+          <a href="https://commons.wikimedia.org/wiki/File:Rafting_no_Rio_Jacar%C3%A9_Pepira.jpg" target="_blank" rel="noopener noreferrer">User:Rangelpalma, Rio Jacaré Pepira (domínio público)</a>, via Wikimedia Commons.
+        </small>
+      </p>
+      <nav class="redes-sociais" aria-label="Redes sociais">
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+          <img src="imagens/facebook.svg" alt="Facebook">
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+          <img src="imagens/linkedin.svg" alt="LinkedIn">
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+          <img src="imagens/instagram.svg" alt="Instagram">
+        </a>
+      </nav>
     </footer>
   </body>
 </html>
